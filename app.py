@@ -21,3 +21,6 @@ def lay_xe(bien_so, gio_ra):
 
 if __name__ == "__main__":
     print("Quản lý nhà gửi xe")
+    print(gui_xe("75A-12345", "o_to", 8))    # True
+    print(gui_xe("75A-12345", "o_to", 9))    # False (trùng biển số)
+    print(gui_xe("75B-11111", "xe_dap", 9))  # False (sai loại xe)
