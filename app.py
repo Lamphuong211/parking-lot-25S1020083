@@ -14,7 +14,9 @@ def gui_xe(bien_so, loai, gio_vao):
     return True
 
 def xem_bai_xe():
-    pass
+    for xe in bai_xe:
+        print(f"{xe['bien_so']} - {xe['loai']} - {xe['gio_vao']}")
+    return SUC_CHUA - len(bai_xe)
 
 def lay_xe(bien_so, gio_ra):
     pass
@@ -24,3 +26,4 @@ if __name__ == "__main__":
     print(gui_xe("75A-12345", "o_to", 8))    # True
     print(gui_xe("75A-12345", "o_to", 9))    # False (trùng biển số)
     print(gui_xe("75B-11111", "xe_dap", 9))  # False (sai loại xe)
+    print("Chỗ trống:", xem_bai_xe())
